@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+/* calculator box */
+.inpucal{
+    width:100%;
+    max-width:400px;
+    margin:auto;
+}
+
+/* input display */
+input{
+    width:100%;
+    min-height:10vh;
+    margin:20px auto;
+    padding:10px;
+    display:block;
+    font-size:22px;
+    text-align:right;
+    box-shadow: 0 0 20px coral;
+    border-radius:8px;
+    border:none;
+    outline:none;
+    background:red;
+}
+
+/* button container */
+.button {
+    width:100%;
+    min-height:70vh;
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:8px;
+    padding:10px;
+    box-shadow: 0 0 8px red;
+    border-radius:8px;
+    background-color: coral;
+}
+/* all buttons */
+.button button{
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background-color: red;
+}
+
+/* hover effect on button */
+.button button:hover{
+    background-color: blue;
+    color:white;
+}
+
+/* special buttons (C, =) */
+.spt{
+    grid-column: span 2;
+    background:orange;
+}
